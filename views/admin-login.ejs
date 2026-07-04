@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body class="page-admin-login">
+  <%- include('partials/menu') %>
+
+  <main class="auth-page">
+    <form class="auth-card" action="/admin/login" method="POST" autocomplete="off">
+      <h1>Admin Login</h1>
+      <p class="subtitle">Enter your password to manage products.</p>
+
+      <% if (error) { %>
+        <p class="form-error"><%= error %></p>
+      <% } %>
+
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>" />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required autofocus />
+
+      <button type="submit" class="btn-primary">Log In</button>
+    </form>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>

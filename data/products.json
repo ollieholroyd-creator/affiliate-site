@@ -1,0 +1,92 @@
+[
+  {
+    "id": "demo-1",
+    "name": "Wireless Charging Stand",
+    "imageUrl": "https://picsum.photos/seed/charge-stand/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE1?tag=youraffiliateid-20",
+    "rating": 4.5,
+    "platform": "youtube",
+    "createdAt": 1751000000000
+  },
+  {
+    "id": "demo-2",
+    "name": "4K Streaming Webcam",
+    "imageUrl": "https://picsum.photos/seed/webcam/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE2?tag=youraffiliateid-20",
+    "rating": 5,
+    "platform": "youtube",
+    "createdAt": 1751000100000
+  },
+  {
+    "id": "demo-3",
+    "name": "Ring Light Kit",
+    "imageUrl": "https://picsum.photos/seed/ringlight/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE3?tag=youraffiliateid-20",
+    "rating": 4,
+    "platform": "tiktok",
+    "createdAt": 1751000200000
+  },
+  {
+    "id": "demo-4",
+    "name": "Portable Phone Gimbal",
+    "imageUrl": "https://picsum.photos/seed/gimbal/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE4?tag=youraffiliateid-20",
+    "rating": 4.5,
+    "platform": "tiktok",
+    "createdAt": 1751000300000
+  },
+  {
+    "id": "demo-5",
+    "name": "Minimalist Desk Lamp",
+    "imageUrl": "https://picsum.photos/seed/desklamp/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE5?tag=youraffiliateid-20",
+    "rating": 4,
+    "platform": "instagram",
+    "createdAt": 1751000400000
+  },
+  {
+    "id": "demo-6",
+    "name": "Aesthetic Storage Bins",
+    "imageUrl": "https://picsum.photos/seed/storagebins/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE6?tag=youraffiliateid-20",
+    "rating": 3.5,
+    "platform": "instagram",
+    "createdAt": 1751000500000
+  },
+  {
+    "id": "demo-7",
+    "name": "Noise Cancelling Earbuds",
+    "imageUrl": "https://picsum.photos/seed/earbuds/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE7?tag=youraffiliateid-20",
+    "rating": 4.5,
+    "platform": "facebook",
+    "createdAt": 1751000600000
+  },
+  {
+    "id": "demo-8",
+    "name": "Compact Air Fryer",
+    "imageUrl": "https://picsum.photos/seed/airfryer/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE8?tag=youraffiliateid-20",
+    "rating": 5,
+    "platform": "facebook",
+    "createdAt": 1751000700000
+  },
+  {
+    "id": "demo-9",
+    "name": "Ceramic Plant Pots (Set of 3)",
+    "imageUrl": "https://picsum.photos/seed/plantpots/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE9?tag=youraffiliateid-20",
+    "rating": 4,
+    "platform": "pinterest",
+    "createdAt": 1751000800000
+  },
+  {
+    "id": "demo-10",
+    "name": "Cozy Knit Throw Blanket",
+    "imageUrl": "https://picsum.photos/seed/throwblanket/600/600",
+    "affiliateLink": "https://www.amazon.com/dp/EXAMPLE10?tag=youraffiliateid-20",
+    "rating": 4.5,
+    "platform": "pinterest",
+    "createdAt": 1751000900000
+  }
+]

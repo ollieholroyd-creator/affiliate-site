@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body class="page-platform">
+  <%- include('partials/menu') %>
+
+  <main class="platform-page">
+    <header class="platform-header">
+      <span class="platform-header-icon"><%- icons[platform] %></span>
+      <h1><%= platformLabel %> Picks</h1>
+      <p class="subtitle">Our favorite finds, shared with our <%= platformLabel %> audience.</p>
+    </header>
+
+    <% if (products.length === 0) { %>
+      <div class="empty-state">
+        <p>No picks posted here yet — check back soon.</p>
+      </div>
+    <% } else { %>
+      <div class="product-grid">
+        <% products.forEach(function(product) { %>
+          <div class="product-card">
+            <div class="product-image">
+              <img src="<%= product.imageUrl %>" alt="<%= product.name %>" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-name"><%= product.name %></h3>
+              <div class="star-rating" aria-label="Rated <%= product.rating %> out of 5">
+                <div class="star-row star-row-back">
+                  <% for (let i = 0; i < 5; i++) { %><%- icons.star %><% } %>
+                </div>
+                <div class="star-row star-row-front" style="width: <%= (product.rating / 5) * 100 %>%">
+                  <% for (let i = 0; i < 5; i++) { %><%- icons.star %><% } %>
+                </div>
+              </div>
+              <span class="rating-number"><%= product.rating %> / 5</span>
+              <a class="amazon-btn" href="<%= product.affiliateLink %>" target="_blank" rel="nofollow sponsored noopener">
+                <span class="icon"><%- icons.bag %></span> View on Amazon
+              </a>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    <% } %>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>

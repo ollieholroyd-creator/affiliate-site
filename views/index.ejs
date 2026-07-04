@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body class="page-home">
+  <%- include('partials/menu') %>
+
+  <main class="home-hero">
+    <div class="home-content">
+      <p class="eyebrow">Welcome</p>
+      <h1>Where did you find us?</h1>
+      <p class="subtitle">Tap your platform to see the picks we shared there.</p>
+
+      <div class="platform-grid">
+        <a class="platform-card" href="/platform/youtube">
+          <span class="platform-icon"><%- icons.youtube %></span>
+          <span class="platform-name">YouTube</span>
+        </a>
+        <a class="platform-card" href="/platform/tiktok">
+          <span class="platform-icon"><%- icons.tiktok %></span>
+          <span class="platform-name">TikTok</span>
+        </a>
+        <a class="platform-card" href="/platform/instagram">
+          <span class="platform-icon"><%- icons.instagram %></span>
+          <span class="platform-name">Instagram</span>
+        </a>
+        <a class="platform-card" href="/platform/facebook">
+          <span class="platform-icon"><%- icons.facebook %></span>
+          <span class="platform-name">Facebook</span>
+        </a>
+        <a class="platform-card" href="/platform/pinterest">
+          <span class="platform-icon"><%- icons.pinterest %></span>
+          <span class="platform-name">Pinterest</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>
